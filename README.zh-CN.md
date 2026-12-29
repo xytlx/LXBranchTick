@@ -1,5 +1,8 @@
 # LXBranchTick · 多层任务拆解与进度
 
+**0.1.1**  在离线网页按 **Alt + /**，输入按钮或输入框名称，按回车即可定位。不会自动执行操作。按 Esc 返回。 支持系统的减少动画设置。
+
+
 [下载独立程序](https://github.com/xytlx/LXBranchTick/releases/latest/download/LXBranchTick.html) · [English](README.md)
 
 **多层任务拆解与进度**。将 **LXBranchTick.html** 保存到固定文件夹，双击即可离线使用。首次为英文，点右上角 **简体中文** 切换。无需解压源码、安装程序或登录账号。
